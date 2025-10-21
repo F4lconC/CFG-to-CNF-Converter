@@ -243,23 +243,23 @@ class CFGtoCNFConverter:
         return cfg
 
 
-if __name__ == "__main__":
-    converter = CFGtoCNFConverter()
+#if __name__ == "__main__":
+#    converter = CFGtoCNFConverter()
 
-    cfg1 = CFG({"S", "A", "B"}, {"a", "b"}, {("S", "B", "a A", "a", "S"), ("A", "a B B", ""), ("B", "A a", "b")}, "S")
-    cfg2 = CFG({"S", "A", "B"}, {"a", "b"}, {("S", "A S B"), ("A", "a A S", "a", ""), ("B", "S b S", "A", "b b")}, "S")
-    cfg3 = CFG({"S", "A", "B"}, {"a", "b"}, {("S", "A A A", "B"), ("A", "a A", "B"), ("B", "")}, "S")
-    cfg4 = CFG({"S", "A", "B", "C"}, {"a", "b"}, {("S", "A B S", "B b"), ("A", "a A", ""), ("B", "b", ""), ("C", "a b")}, "S")
-    cfg5 = CFG({"S", "A", "B", "C"}, {"a", "b"}, {("S", "A B S", "B b"), ("A", "a A B", "C", ""), ("B", "b", "A"), ("C", "a b")}, "S")
+#    cfg1 = CFG({"S", "A", "B"}, {"a", "b"}, {("S", "B", "a A", "a", "S"), ("A", "a B B", ""), ("B", "A a", "b")}, "S")
+#    cfg2 = CFG({"S", "A", "B"}, {"a", "b"}, {("S", "A S B"), ("A", "a A S", "a", ""), ("B", "S b S", "A", "b b")}, "S")
+#    cfg3 = CFG({"S", "A", "B"}, {"a", "b"}, {("S", "A A A", "B"), ("A", "a A", "B"), ("B", "")}, "S")
+#    cfg4 = CFG({"S", "A", "B", "C"}, {"a", "b"}, {("S", "A B S", "B b"), ("A", "a A", ""), ("B", "b", ""), ("C", "a b")}, "S")
+#    cfg5 = CFG({"S", "A", "B", "C"}, {"a", "b"}, {("S", "A B S", "B b"), ("A", "a A B", "C", ""), ("B", "b", "A"), ("C", "a b")}, "S")
 
-    print(converter.convert(cfg1))
-    print("-----------------------------------------------------------------")
-    print(converter.convert(cfg2))
-    print("-----------------------------------------------------------------")
-    print(converter.convert(cfg3))
-    print("-----------------------------------------------------------------")
-    print(converter.convert(cfg4))
-    print("-----------------------------------------------------------------")
-    print(converter.convert(cfg5))
+#    print(converter.convert(cfg1))
+#    print("-----------------------------------------------------------------")
+#    print(converter.convert(cfg2))
+#    print("-----------------------------------------------------------------")
+#    print(converter.convert(cfg3))
+#    print("-----------------------------------------------------------------")
+#    print(converter.convert(cfg4))
+#    print("-----------------------------------------------------------------")
+#    print(converter.convert(cfg5))
 
 
